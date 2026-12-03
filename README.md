@@ -34,3 +34,6 @@ A inteligência do projeto não pode morar no agente nem no chat. Ela mora em ar
 
 ## Critério de aceite do repositório
 Um agente **sem nenhum contexto** recebe uma tarefa nova, lê só os arquivos e chega às decisões que o dono chegaria. Enquanto não chegar, o problema é o registro, não o agente. O teste está em `_testes/`.
+
+## Licença
+MIT. Ver `LICENSE`.
